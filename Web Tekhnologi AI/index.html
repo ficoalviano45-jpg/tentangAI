@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fico Alviano Gaming Store - Toko Gaming Terlengkap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🎮 Fico Alviano Store</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Selamat Datang di Fico Alviano Gaming Store</h1>
+        <p>Toko Gaming Terlengkap dengan Harga Terbaik!</p>
+        <p style="font-size: 1rem; margin-top: 1rem; opacity: 0.9;">Terima kasih telah mengunjungi toko kami. Kami menyediakan berbagai peralatan gaming berkualitas untuk pengalaman bermain game terbaik Anda!</p>
+    </section>
+
+    <section class="products" id="products">
+        <div class="product-card">
+            <div class="product-image">🎮</div>
+            <div class="product-name">Gaming Console Pro</div>
+            <div class="product-desc">Konsol gaming generasi terbaru dengan grafis 4K</div>
+            <div class="product-price">Rp 5.999.000</div>
+            <button class="btn" onclick="addToCart('Gaming Console Pro')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">⌨️</div>
+            <div class="product-name">Mechanical Keyboard RGB</div>
+            <div class="product-desc">Keyboard mechanical dengan RGB lighting premium</div>
+            <div class="product-price">Rp 1.299.000</div>
+            <button class="btn" onclick="addToCart('Mechanical Keyboard RGB')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">🖱️</div>
+            <div class="product-name">Gaming Mouse Pro</div>
+            <div class="product-desc">Mouse gaming dengan sensor presisi tinggi</div>
+            <div class="product-price">Rp 599.000</div>
+            <button class="btn" onclick="addToCart('Gaming Mouse Pro')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">🎧</div>
+            <div class="product-name">Headset 7.1 Surround</div>
+            <div class="product-desc">Headset gaming dengan audio surround 7.1</div>
+            <div class="product-price">Rp 899.000</div>
+            <button class="btn" onclick="addToCart('Headset 7.1 Surround')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">🖥️</div>
+            <div class="product-name">Gaming Monitor 144Hz</div>
+            <div class="product-desc">Monitor 27" dengan refresh rate 144Hz</div>
+            <div class="product-price">Rp 3.499.000</div>
+            <button class="btn" onclick="addToCart('Gaming Monitor 144Hz')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">🪑</div>
+            <div class="product-name">Gaming Chair Premium</div>
+            <div class="product-desc">Kursi gaming ergonomis dengan bahan premium</div>
+            <div class="product-price">Rp 2.799.000</div>
+            <button class="btn" onclick="addToCart('Gaming Chair Premium')">Tambah ke Keranjang</button>
+        </div>
+    </section>
+
+    <div class="cart-icon" onclick="showCart()">
+        🛒
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
